@@ -1,49 +1,25 @@
-# OPER360 | Turizm Operasyon Merkezi
+# OPER360 | Ürün Portföyü
 
-**Grupların, transferlerin ve misafir deneyiminin tek bir çalışma alanından yönetimi.**
+**Turizm operasyonlarının uçtan uca ürün turu.** Grupların günlük planından transferlere, karşılama belgelerinden misafir geri bildirimine ve ekip yönetimine kadar.
 
-> **Portföy gösterimi.** Aşağıdaki temsili arayüz ekranları sıfırdan, tamamen kurgusal verilerle hazırlandı. Canlı sistemden alınmış ekran görüntüleri değildir. Bu depoda ürünün kaynak kodu veya gerçek operasyon verisi bulunmaz.
+> Galerilerdeki 34 arayüz temsili olarak yeniden çizildi. Tamamen kurgusal veriler kullanıldı; canlı sistemden görüntü, ürün kaynak kodu veya şirket verisi paylaşılmadı. Galeri bir ürün tanıtımıdır, çalışan OPER360 uygulaması değildir.
 
-![OPER360 ürün turu: dört kurgusal ekranın animasyonlu önizlemesi](screens/00-urun-turu.gif)
+![Animasyonlu OPER360 ürün turu](screens/00-urun-turu.gif)
 
-[Operasyon Merkezi](#01--operasyon-merkezi) · [Ekip Tur Takibi](#02--ekip-tur-takibi) · [Balon Takibi](#03--balon-takibi) · [Misafir Anketleri](#04--misafir-anketleri)
+## Bölüm bölüm gez
 
-## Tasarım problemi
+### [Operasyonun günlük akışı](galeriler/01-gunluk-operasyon.md)
 
-Bir turizm operasyonunda asıl zorluk veriyi görmek değil, **bugün hangi işe müdahale etmek gerektiğini** hızlı anlamak. OPER360; ekiplerin günlük programı, grup hareketlerini ve misafir geri bildirimlerini aynı iş akışında incelemesi için tasarlandı. Kişisel iş takibi ile ekip görünümü ayrı tutulur.
+Operasyon Merkezi · Gruplarım · Görevler ve Takvim · Ekip Tur Takibi · Kontrol Odası · Gece Operasyonu · Kararlar ve Teyitler · Planlayıcı ve Rota Stüdyosu · Program ve Rehber Kontrolü · Saha Operasyonu
 
-## 01 / Operasyon Merkezi
+### [Transfer, tur ve konaklama](galeriler/02-transfer-tur-konaklama.md)
 
-![Örnek OPER360 operasyon merkezi: KPI kartları, öncelikli işler ve günün akışı](screens/01-operasyon-merkezi.png)
+Transferler · Transfer Vardiya Kapanışı · Otel, Rezervasyon ve Oda Listesi · Welcome Letter · Balon Uçuş Takibi · Aylık Balon Grup Takibi · Chios Takibi · Grup Kapanışı ve Raporlar · Sheets, Excel ve Operasyon Araçları
 
-- **Özet:** Günün grupları, planlı transferler, teyit bekleyen işler ve anket yanıtları.
-- **Aksiyon:** Teyit bekleyen işler ve sıradaki görevler, durumlarıyla birlikte gösterilir.
-- **Devir:** Açık işler ekip tarafından izlenebilir; taslak veya teyitsiz kayıt tamamlandı sayılmaz.
+### [Misafir deneyimi ve iletişim](galeriler/03-misafir-iletisim.md)
 
-## 02 / Ekip Tur Takibi
+Anket Grupları ve QR · Misafir Anketi Formu · Anket Yanıtları ve Takip · Misafir Anketi Analizi · Ekip Sohbeti ve Asistan · WhatsApp Pilot Alanı · Duyurular, Güncellemeler ve Bildirimler · Ürün Geri Bildirimi
 
-![Örnek günlük grup radarı: tarih şeridi, Kapadokya, Pamukkale ve Kuşadası kartları](screens/02-ekip-tur-takibi.png)
+### [Yönetim ve kişisel alan](galeriler/04-yonetim-kisisel.md)
 
-- **Gün ve bölge:** Ekip, sadece kendine atanmış grupları değil, yetkisi dahilindeki operasyonu gün gün inceler.
-- **Grup kartı:** Grup kodu, planlanan saat, kişi sayısı ve takip durumu aynı yerde.
-- **Ek tur:** Program, saat ve kapasite teyit edilmeden fırsat kesin satış sayılmaz.
-
-## 03 / Balon Takibi
-
-![Örnek balon planlama ekranı: hava tahmini, temsilî resmî durum ve grup listesi](screens/03-balon-takibi.png)
-
-- **İki ayrı bilgi:** Hava tahmini planlamaya yardımcı olur; resmî karar ve fiilî gerçekleşme ayrı durumlar olarak ele alınır.
-- **Doğru gün:** Kapadokya örneğinde, bölge giriş tarihi ile planlanan uçuş tarihi ayrı görünür.
-- **Doğru sayı:** Grup mevcudu, teyitli balon rezervasyonundan ayrı tutulur.
-
-## 04 / Misafir Anketleri
-
-![Örnek anket analizi: hizmet karşılaştırması ve kurgusal grup klasörleri](screens/04-misafir-anketleri.png)
-
-- **Gruba özel QR:** Welcome Letter ile paylaşılabilen QR, ilgili grubun dilindeki ankete yönlendirir. QR’ın hazır olması anketin hemen açıldığı anlamına gelmez.
-- **Yanıtlar ayrı:** Her grubun yanıtları kendi klasöründe. Yanıt sayısı, tekil misafir sayısı olarak yorumlanmaz.
-- **Hizmet analizi:** Rehber, konaklama, restoran ve ulaşım sonuçları ayrı; puan ortalaması değerlendirme sayısıyla birlikte. PDF ve Excel raporlama desteklenir.
-
-## Portföy kapsamı
-
-Kurgusal grup kodları ve örnek sayılar yalnızca iş akışını anlatır. Şirket adı, yolcu ve çalışan bilgileri, canlı anket bağlantıları, müşteri kayıtları, veritabanı, erişim bilgileri ve uygulama kodu paylaşılmaz. Bu depo yalnızca tanıtım metni ve görsellerden oluşur; kurulum paketi veya çalışan bir demo içermez.
+Çalışma Alanı, Kullanıcılar ve Yetkiler · Entegrasyonlar ve Yedekler · Hesap ve Güvenlik · Görünüm ve Kişiselleştirme · Telefona Kur, Eğitim ve Öğretici · Değişiklik Geçmişi ve Proje Durumu · Acente Tanıtımı ve Plan Yönetimi
